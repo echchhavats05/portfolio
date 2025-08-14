@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Echchha Vats — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress -->
+  <div id="progress"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- Animated gradient blobs background -->
+  <div class="bg">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <!-- Floating Navbar -->
+  <nav class="nav glass reveal">
+    <a href="#home" class="brand">
+      <span class="brand-dot"></span>Echchha <b>Vats</b>
+    </a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="modeToggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero container reveal">
+    <div class="hero-card glass">
+      <p class="eyebrow">Aspiring Web Developer</p>
+      <h1>
+        Hi, I’m <span class="grad">Echchha Vats</span>
+        <span class="typing" aria-label="typing roles"></span>
+      </h1>
+      <p class="sub">
+        I build responsive, user‑friendly web apps with clean design and solid engineering.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn outline" href="mailto:echchhavats57@gmail.com">Hire Me</a>
+      </div>
+      <div class="contacts">
+        <a href="tel:+919760495046">📞 +91 97604 95046</a>
+        <span>·</span>
+        <a href="mailto:echchhavats57@gmail.com">✉ echchhavats57@gmail.com</a>
+        <span>·</span>
+        <a target="_blank" href="https://github.com/echchhavats05">💻 GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="container section reveal">
+    <div class="section-head">
+      <h2 class="section-title"><span class="grad">About</span> Me</h2>
+      <p class="section-sub">Career Objective & background</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card glass">
+        <h3>Career Objective</h3>
+        <p>
+          Aspiring web developer and computer science student seeking a Web Development Internship to enhance and apply knowledge in
+          HTML, CSS, JavaScript, React.js, Node.js, and MongoDB. Passionate about building responsive, user‑friendly web apps and eager
+          to contribute to innovative teams while gaining practical industry experience.
+        </p>
+      </div>
+      <div class="about-card glass">
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li>
+            <b>COER University</b> — B.Tech (2023–2027)
+            <span>Roorkee, Uttarakhand · CGPA: 8.83/10</span>
+          </li>
+          <li>
+            <b>D.U.V Inter College</b> — Intermediate (2022)
+            <span>78.2%</span>
+          </li>
+          <li>
+            <b>D.U.V Inter College</b> — High School (2020)
+            <span>84.64%</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="container section reveal">
+    <div class="section-head">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-sub">Hands‑on learning & impact</p>
+    </div>
+    <div class="cards">
+      <article class="card tilt glass">
+        <div class="card-top">
+          <h3>Codsoft — Internship</h3>
+          <span class="badge">Aug 2024 – Sep 2024 · Remote</span>
+        </div>
+        <p class="muted">Python Programming</p>
+        <ul class="list">
+          <li>Built To‑Do List, GUI Calculator, Password Generator to improve automation & UX.</li>
+          <li>Modular programming practices increased code reuse & readability by ~30%.</li>
+          <li>Analyzed I/O patterns, reduced bottlenecks, improved response time.</li>
+          <li>Praised for clean UI/UX and logical flow in review meetings.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container section reveal">
+    <div class="section-head">
+      <h2 class="section-title"><span class="grad">Featured</span> Projects</h2>
+      <p class="section-sub">Crafted with attention to detail</p>
+    </div>
+    <div class="grid3">
+      <!-- Project 1 -->
+      <article class="proj card3D glass tilt">
+        <div class="proj__inner">
+          <div class="proj__front">
+            <h3>Hotel Booking Website</h3>
+            <p class="stack">MongoDB · Express · React · Node · JWT · REST</p>
+          </div>
+          <div class="proj__back">
+            <ul>
+              <li>Secure auth & dynamic room listings.</li>
+              <li>REST APIs for booking & availability.</li>
+              <li>Responsive React UI with validation.</li>
+            </ul>
+            <!-- Add links if you have live/demo -->
+            <!-- <a class="link" href="#" target="_blank">Live</a> -->
+            <!-- <a class="link" href="#" target="_blank">Code</a> -->
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="proj card3D glass tilt">
+        <div class="proj__inner">
+          <div class="proj__front">
+            <h3>Spotify Clone</h3>
+            <p class="stack">HTML · CSS · JavaScript</p>
+          </div>
+          <div class="proj__back">
+            <ul>
+              <li>Clean, responsive UI with controls.</li>
+              <li>Playlist & progress interactions.</li>
+              <li>Mobile‑first, media queries.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="proj card3D glass tilt">
+        <div class="proj__inner">
+          <div class="proj__front">
+            <h3>Netflix Clone</h3>
+            <p class="stack">HTML · CSS</p>
+          </div>
+          <div class="proj__back">
+            <ul>
+              <li>Pixel‑perfect landing page clone.</li>
+              <li>Flexbox grid & responsive design.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section class="container section reveal">
+    <div class="section-head">
+      <h2 class="section-title">Publications</h2>
+      <p class="section-sub">Research & exploration</p>
+    </div>
+    <div class="cards">
+      <article class="card glass">
+        <h3>Multimodal LLMs for Hand‑Drawn Flowcharts & Figures</h3>
+        <p class="muted">
+          Evaluated GPT‑4o, LLaVA, and Phi‑3‑Vision for reasoning, localization, and summarization on benchmark datasets.
+          Contributed to literature review, comparative model analysis, and drafting with OCR + segmentation + prompt engineering ideas.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills (SVG rings) -->
+  <section id="skills" class="container section reveal">
+    <div class="section-head">
+      <h2 class="section-title"><span class="grad">Skills</span> Overview</h2>
+      <p class="section-sub">Animated proficiency rings</p>
+    </div>
+    <div class="rings">
+      <div class="ring" data-value="90" data-label="HTML/CSS"></div>
+      <div class="ring" data-value="80" data-label="JavaScript"></div>
+      <div class="ring" data-value="75" data-label="React.js"></div>
+      <div class="ring" data-value="70" data-label="MySQL"></div>
+      <div class="ring" data-value="85" data-label="C/C++"></div>
+    </div>
+
+    <div class="chips">
+      <span class="chip">Git</span>
+      <span class="chip">GitHub</span>
+      <span class="chip">DSA</span>
+      <span class="chip">DBMS</span>
+      <span class="chip">Algorithms</span>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container section reveal">
+    <div class="section-head">
+      <h2 class="section-title">Let’s <span class="grad">Talk</span></h2>
+      <p class="section-sub">Contact form & location</p>
+    </div>
+    <div class="contact-grid">
+      <form class="glass form" id="contactForm" novalidate>
+        <div class="frow">
+          <label>Name</label>
+          <input type="text" name="name" required placeholder="Your full name">
+        </div>
+        <div class="frow">
+          <label>Email</label>
+          <input type="email" name="email" required placeholder="name@example.com">
+        </div>
+        <div class="frow">
+          <label>Message</label>
+          <textarea name="message" rows="4" required placeholder="Write your message..."></textarea>
+        </div>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="form-note">This demo form validates on the client side.</p>
+      </form>
+
+      <div class="glass map">
+        <iframe
+          title="Shamli, Uttar Pradesh"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Shamli%2C%20Uttar%20Pradesh&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="container">
+    <p>© <span id="year"></span> Echchha Vats · <a href="tel:+919760495046">Call</a> · <a href="mailto:echchhavats57@gmail.com">Email</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
